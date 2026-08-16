@@ -267,4 +267,12 @@ export const tools: Tool[] = [
     rating: 4.4,
     url: "https://tabnine.com",
   },
+  {
+    name: "Agent QA",
+    description: "Natural-language web and mobile regression tests with run memory; source-available, with provider costs possible",
+    category: "Coding",
+    pricing: "Free",
+    rating: 0,
+    url: "https://github.com/vostride/agent-qa",
+  },
 ]
